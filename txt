@@ -1,0 +1,10 @@
+const formPostHandler = (data) => {
+    if (!data.listsName.trim()) return; // stops empty tasks
+
+    addTaskHandler({
+      id: Date.now(),
+      name: data.listsName,
+    });
+
+    reset(); // clears the input box
+  };
